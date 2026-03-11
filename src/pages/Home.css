@@ -1,0 +1,275 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.Navbar {
+  display: flex;
+  padding: 18px 40px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  border-bottom:1px solid black;
+}
+
+.Navbar h1 {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding-right: 40px;
+  font-family: 'Times New Roman', Times, serif;
+}
+ .greeting{
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding-right: 40px;
+  font-style: italic;
+  
+}
+
+/* Navbar buttons */
+.Navbar button {
+  margin-left: 15px;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 20px;
+  background-color: white;
+  color: #764ba2;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.Navbar button:hover {
+  background-color: #f1f1f1;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* ========================= */
+/* INFO BAR */
+/* ========================= */
+
+.infobar {
+  margin-top: 15px;
+  font-weight: 500;
+  color: green;
+  text-align: center;
+}
+
+/* ========================= */
+/* OVERLAY */
+/* ========================= */
+
+.overlay,
+.overlay1 {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ========================= */
+/* MODAL */
+/* ========================= */
+
+.modal,
+.modal1 {
+  background: white;
+  padding: 30px;
+  width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+  animation: popup 0.3s ease;
+  text-align: center;
+}
+
+@keyframes popup {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.modal h2,
+.modal1 h2 {
+  margin-bottom: 20px;
+  color: #764ba2;
+}
+
+/* ========================= */
+/* INPUT FIELDS */
+/* ========================= */
+
+.modal input,
+.modal1 input {
+  width: 100%;
+  padding: 10px;
+  margin: 12px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.modal input:focus,
+.modal1 input:focus {
+  border-color: #764ba2;
+  box-shadow: 0 0 6px #764ba2;
+}
+
+/* ========================= */
+/* BUTTONS INSIDE MODAL */
+/* ========================= */
+
+.modal button,
+.modal1 button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+  border: none;
+  background: #764ba2;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.modal button:hover,
+.modal1 button:hover {
+  background: #5a3790;
+}
+
+/* Close button style (last button) */
+.modal button:last-child,
+.modal1 button:last-child {
+  background: #ccc;
+  color: black;
+}
+
+.modal button:last-child:hover,
+.modal1 button:last-child:hover {
+  background: #999;
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media (max-width: 500px) {
+  .modal,
+  .modal1 {
+    width: 90%;
+  }
+
+  .Navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+.information
+{
+  color: red;
+}
+.greeting
+{
+  text-align: center;
+}
+.jobpost {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 30px;
+  justify-content: center;
+}
+
+.jobcard {
+  background: #ffffff;
+  width: 300px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.jobcard:hover {
+  transform: translateY(-5px);
+}
+
+.role {
+  color: #2c3e50;
+  margin-bottom: 8px;
+}
+
+.companyname {
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.qualification {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.package {
+  color: green;
+}
+.jobcard {
+  background: #ffffff;
+  width: 320px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.1);
+  transition: 0.3s ease;
+}
+
+.jobcard:hover {
+  transform: translateY(-5px);
+}
+
+.address {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+.contact {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.package {
+  color: green;
+  font-weight: bold;
+}
+.Applybutton
+{
+  margin-top: 20px;
+  background-color: green;
+  color: whitesmoke;
+  border-radius: 10%;
+  width: 60px;
+  height: 30px;
+}
+.Applybutton:hover
+{
+  background-color: rgba(119, 128, 0, 0.982);
+}
